@@ -1,5 +1,9 @@
 # 🎨 aibooru collector — サポート
 
+**🌐 Language:** **日本語** | [English](https://github.com/neko-ai-pixiv/aibooru-collector-support-en) | [中文](https://github.com/neko-ai-pixiv/aibooru-collector-support-zh) | [Español](https://github.com/neko-ai-pixiv/aibooru-collector-support-es)
+
+---
+
 NovelAI の画像生成プロンプトを効率的に研究するためのツール「aibooru collector」のサポートリポジトリです。
 
 ## ツール概要
