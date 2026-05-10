@@ -1,6 +1,6 @@
 # 🎨 aibooru collector — 支持
 
-**🌐 语言:** [日本語](https://github.com/neko-ai-pixiv/aibooru-collector-support) | [English](https://github.com/neko-ai-pixiv/aibooru-collector-support-en) | **中文** | [Español](https://github.com/neko-ai-pixiv/aibooru-collector-support-es)
+**🌐 语言:** [日本語](README.md) | [English](README_en.md) | **中文** | [Español](README_es.md)
 
 ---
 
